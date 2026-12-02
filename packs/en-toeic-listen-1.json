@@ -1,0 +1,275 @@
+{
+ "id": "en-toeic-listen-1",
+ "ops": [
+  {
+   "op": "units",
+   "lang": "en",
+   "units": [
+    {
+     "t": "多益聽力：Part 2 應答",
+     "lv": null,
+     "cap": "聽問句，選出最適當的回應",
+     "q": [
+      [
+       "When is the deadline for the report?",
+       "By Friday afternoon.",
+       "In the conference room.",
+       "Yes, I wrote it.",
+       "About ten pages.",
+       "原句：When is the deadline for the report?　When 問時間，要回答時間點。"
+      ],
+      [
+       "Who is leading the training session?",
+       "Ms. Cooper from HR.",
+       "At two o'clock.",
+       "It was very helpful.",
+       "Next to the elevator.",
+       "原句：Who is leading the training session?　Who 問人，回答人名或職稱。"
+      ],
+      [
+       "Where can I find the printer paper?",
+       "In the supply closet.",
+       "Around five dollars.",
+       "I printed it yesterday.",
+       "Yes, it's on sale.",
+       "原句：Where can I find the printer paper?　Where 問地點，回答地點。"
+      ],
+      [
+       "Would you like to join us for lunch?",
+       "Sure, I'll be right there.",
+       "She's the new manager.",
+       "Two tickets, please.",
+       "It lasted an hour.",
+       "原句：Would you like to join us for lunch?　邀請句可用 Sure 接受。"
+      ],
+      [
+       "Why was the flight delayed?",
+       "Because of the heavy fog.",
+       "At gate twelve.",
+       "It leaves at noon.",
+       "Yes, it was.",
+       "原句：Why was the flight delayed?　Why 問原因，用 Because of… 回答。"
+      ],
+      [
+       "How much does this jacket cost?",
+       "It's on sale for forty dollars.",
+       "In the fitting room.",
+       "Yes, it's very warm.",
+       "Last winter.",
+       "原句：How much does this jacket cost?　How much 問價錢。"
+      ],
+      [
+       "Could you send me the revised budget?",
+       "I'll email it this afternoon.",
+       "The meeting room is booked.",
+       "I bought it last week.",
+       "It's under the table.",
+       "原句：Could you send me the revised budget?　Could you…? 是請求，回答答應並說明時間。"
+      ],
+      [
+       "Haven't you submitted the application yet?",
+       "No, I'm still gathering the documents.",
+       "Yes, it's on the table.",
+       "I applied at the bank.",
+       "Because the form is blue.",
+       "原句：Haven't you submitted the application yet?　否定疑問句，回答 No 表示還沒做，並說明原因。"
+      ],
+      [
+       "Should we take a taxi or the subway?",
+       "The subway is faster at this hour.",
+       "It was a long ride.",
+       "Yes, we should.",
+       "Three stops from here.",
+       "原句：Should we take a taxi or the subway?　選擇疑問句（A or B）不能用 Yes/No 回答。"
+      ],
+      [
+       "What time does the museum close?",
+       "At five thirty.",
+       "It's near the station.",
+       "I enjoyed it a lot.",
+       "For two hours.",
+       "原句：What time does the museum close?　What time 問幾點。"
+      ],
+      [
+       "Do you know where the manager's office is?",
+       "It's down the hall on the left.",
+       "He's been here for ten years.",
+       "Yes, I met him.",
+       "At nine o'clock tomorrow.",
+       "原句：Do you know where the manager's office is?　間接問句問地點，回答位置。"
+      ],
+      [
+       "Why don't we reschedule the meeting?",
+       "Good idea. Thursday works for me.",
+       "It's a long meeting.",
+       "In room 204.",
+       "She is the scheduler.",
+       "原句：Why don't we reschedule the meeting?　Why don't we…? 是提議，可回答同意並提出時間。"
+      ]
+     ],
+     "ty": "listen"
+    },
+    {
+     "t": "多益聽力：Part 3 簡短對話 1",
+     "lv": null,
+     "cap": "聽內容，回答問題",
+     "q": [
+      [
+       "W: Did you finish the sales report? / M: Almost. I just need to add the last chart. / W: Great. Please send it to me before the 3 o'clock meeting.¶What does the woman ask the man to do?",
+       "Send a report before a meeting",
+       "Attend a sales training",
+       "Reserve a meeting room",
+       "Call a client",
+       "原文：W: Did you finish the sales report? / M: Almost. I just need to add the last chart. / W: Great. Please send it to me before the 3 o'clock meeting.　問：What does the woman ask the man to do?　最後一句 Please send it to me before the 3 o'clock meeting。"
+      ],
+      [
+       "M: Excuse me, my flight to Seattle was canceled. / W: I'm sorry. I can put you on the 7 p.m. flight. / M: That works. Can I get a meal voucher?¶What problem does the man have?",
+       "His flight was canceled.",
+       "He lost his passport.",
+       "He missed a bus.",
+       "His luggage is damaged.",
+       "原文：M: Excuse me, my flight to Seattle was canceled. / W: I'm sorry. I can put you on the 7 p.m. flight. / M: That works. Can I get a meal voucher?　問：What problem does the man have?　第一句直接說明班機被取消。"
+      ],
+      [
+       "W: Hello, I'd like to return this blender. / M: Do you have the receipt? / W: Yes, here it is. It stopped working after two days.¶Why is the woman at the store?",
+       "To return a product",
+       "To apply for a job",
+       "To buy a gift",
+       "To pick up an order",
+       "原文：W: Hello, I'd like to return this blender. / M: Do you have the receipt? / W: Yes, here it is. It stopped working after two days.　問：Why is the woman at the store?　return this blender＝退回攪拌機。"
+      ],
+      [
+       "M: The printer on the second floor is out of order again. / W: I'll call the repair service right away. / M: Thanks. In the meantime, I'll use the one downstairs.¶What will the woman do?",
+       "Contact a repair service",
+       "Buy a new printer",
+       "Move to the second floor",
+       "Order office supplies",
+       "原文：M: The printer on the second floor is out of order again. / W: I'll call the repair service right away. / M: Thanks. In the meantime, I'll use the one downstairs.　問：What will the woman do?　I'll call the repair service＝聯絡維修服務。"
+      ],
+      [
+       "W: Are you coming to the staff party on Friday? / M: I'd love to, but I'm flying to Chicago that evening. / W: That's too bad. We'll miss you.¶Why can't the man attend the party?",
+       "He will be traveling.",
+       "He has to work late.",
+       "He is feeling sick.",
+       "He is on vacation.",
+       "原文：W: Are you coming to the staff party on Friday? / M: I'd love to, but I'm flying to Chicago that evening. / W: That's too bad. We'll miss you.　問：Why can't the man attend the party?　he is flying to Chicago＝要出差或旅行。"
+      ],
+      [
+       "M: I'd like to book a table for six tomorrow at seven. / W: I'm sorry, we're fully booked at seven. Would eight o'clock work? / M: Eight is fine.¶What does the woman suggest?",
+       "A later time",
+       "A different restaurant",
+       "A smaller table",
+       "A take-out order",
+       "原文：M: I'd like to book a table for six tomorrow at seven. / W: I'm sorry, we're fully booked at seven. Would eight o'clock work? / M: Eight is fine.　問：What does the woman suggest?　Would eight o'clock work? 提議晚一點的時間。"
+      ],
+      [
+       "W: Our new intern starts on Monday. Who can show her around? / M: I can. I'll also introduce her to the team.¶What does the man offer to do?",
+       "Show a new employee around",
+       "Train a client",
+       "Prepare a presentation",
+       "Interview a candidate",
+       "原文：W: Our new intern starts on Monday. Who can show her around? / M: I can. I'll also introduce her to the team.　問：What does the man offer to do?　I can＝我可以帶她熟悉環境。"
+      ],
+      [
+       "M: The hotel confirmation says two nights, but I booked three. / W: Let me check... You're right. I'll fix that now.¶What is the man concerned about?",
+       "The length of his reservation",
+       "The price of the room",
+       "The hotel location",
+       "A late checkout",
+       "原文：M: The hotel confirmation says two nights, but I booked three. / W: Let me check... You're right. I'll fix that now.　問：What is the man concerned about?　訂了三晚卻寫兩晚，擔心住宿天數。"
+      ],
+      [
+       "W: Have you seen the schedule for next week? / M: Yes, the client visit moved from Tuesday to Wednesday.¶What has changed?",
+       "The date of a client visit",
+       "The location of a meeting",
+       "The deadline of a report",
+       "The time of a lunch",
+       "原文：W: Have you seen the schedule for next week? / M: Yes, the client visit moved from Tuesday to Wednesday.　問：What has changed?　moved from Tuesday to Wednesday＝日期改變。"
+      ],
+      [
+       "M: Can you help me carry these boxes to the storage room? / W: Sure, but I need to make a phone call first. / M: No problem. I'll wait.¶What will the woman do first?",
+       "Make a phone call",
+       "Open the storage room",
+       "Order boxes",
+       "Talk to a manager",
+       "原文：M: Can you help me carry these boxes to the storage room? / W: Sure, but I need to make a phone call first. / M: No problem. I'll wait.　問：What will the woman do first?　but I need to make a phone call first＝先打電話。"
+      ]
+     ],
+     "ty": "listenq"
+    },
+    {
+     "t": "多益聽力：Part 4 簡短獨白 1",
+     "lv": null,
+     "cap": "聽內容，回答問題",
+     "q": [
+      [
+       "Attention, passengers. Flight 208 to Tokyo is now boarding at gate 15. Please have your boarding pass and passport ready.¶Where is the announcement most likely heard?",
+       "At an airport",
+       "At a train station",
+       "At a hotel",
+       "At a supermarket",
+       "原文：Attention, passengers. Flight 208 to Tokyo is now boarding at gate 15. Please have your boarding pass and passport ready.　問：Where is the announcement most likely heard?　flight、boarding、gate 都是機場用語。"
+      ],
+      [
+       "Good morning, everyone. Starting next Monday, the office will open at 8:30 instead of 9:00. Please update your schedules.¶What is changing?",
+       "The office opening time",
+       "The lunch hours",
+       "The office location",
+       "The dress code",
+       "原文：Good morning, everyone. Starting next Monday, the office will open at 8:30 instead of 9:00. Please update your schedules.　問：What is changing?　open at 8:30 instead of 9:00＝上班時間改變。"
+      ],
+      [
+       "Thank you for calling Greenfield Dental. Our office is closed today for a staff training. We will reopen tomorrow at nine.¶Why is the office closed?",
+       "A staff training",
+       "A holiday",
+       "A repair",
+       "Bad weather",
+       "原文：Thank you for calling Greenfield Dental. Our office is closed today for a staff training. We will reopen tomorrow at nine.　問：Why is the office closed?　closed today for a staff training。"
+      ],
+      [
+       "Welcome to the city museum tour. Please stay with the group and do not touch the exhibits. Photos are allowed, but flash is not.¶What are visitors told not to use?",
+       "A camera flash",
+       "A mobile phone",
+       "A guidebook",
+       "An umbrella",
+       "原文：Welcome to the city museum tour. Please stay with the group and do not touch the exhibits. Photos are allowed, but flash is not.　問：What are visitors told not to use?　Photos are allowed, but flash is not。"
+      ],
+      [
+       "This is a reminder that the quarterly sales meeting will be held in Room 305 at 2 p.m. Refreshments will be provided.¶What will be provided at the meeting?",
+       "Refreshments",
+       "Printed handouts",
+       "Name badges",
+       "Parking passes",
+       "原文：This is a reminder that the quarterly sales meeting will be held in Room 305 at 2 p.m. Refreshments will be provided.　問：What will be provided at the meeting?　Refreshments will be provided＝提供茶點。"
+      ],
+      [
+       "The store's anniversary sale starts Saturday. All items will be 20 percent off, and members will receive an extra 10 percent discount.¶Who will get an extra discount?",
+       "Store members",
+       "New employees",
+       "Students",
+       "Online shoppers",
+       "原文：The store's anniversary sale starts Saturday. All items will be 20 percent off, and members will receive an extra 10 percent discount.　問：Who will get an extra discount?　members will receive an extra 10 percent discount。"
+      ],
+      [
+       "Due to road construction, the number 12 bus will stop at Park Street instead of Central Station until the end of the month.¶What is the listener advised about?",
+       "A change in a bus route",
+       "A new ticket price",
+       "A cancelled service",
+       "A longer schedule",
+       "原文：Due to road construction, the number 12 bus will stop at Park Street instead of Central Station until the end of the month.　問：What is the listener advised about?　停靠站由 Central Station 改為 Park Street，是路線調整。"
+      ],
+      [
+       "Hello, this is Anna from the Harbor Hotel. I'm calling to confirm your reservation for June 5. Please call me back if you need to make any changes.¶Why is the speaker calling?",
+       "To confirm a reservation",
+       "To cancel an order",
+       "To offer a job",
+       "To ask for directions",
+       "原文：Hello, this is Anna from the Harbor Hotel. I'm calling to confirm your reservation for June 5. Please call me back if you need to make any changes.　問：Why is the speaker calling?　I'm calling to confirm your reservation。"
+      ]
+     ],
+     "ty": "listenq"
+    }
+   ]
+  }
+ ]
+}
