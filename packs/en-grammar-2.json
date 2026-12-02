@@ -1,0 +1,272 @@
+{
+ "id": "en-grammar-2",
+ "ops": [
+  {
+   "op": "units",
+   "lang": "en",
+   "units": [
+    {
+     "t": "文法：介系詞與冠詞",
+     "lv": null,
+     "cap": "選出正確答案",
+     "q": [
+      [
+       "She has lived here ___ 2015.",
+       "since",
+       "for",
+       "from",
+       "during",
+       "since＋時間點；for＋一段時間。"
+      ],
+      [
+       "We arrived ___ the airport at 6 a.m.",
+       "at",
+       "in",
+       "on",
+       "to",
+       "arrive at＋小地點；arrive in＋大城市。"
+      ],
+      [
+       "He is good ___ math.",
+       "at",
+       "in",
+       "on",
+       "with",
+       "be good at＝擅長。"
+      ],
+      [
+       "I have ___ umbrella in my bag.",
+       "an",
+       "a",
+       "the",
+       "some",
+       "umbrella 以母音發音開頭，用 an。"
+      ],
+      [
+       "The meeting is ___ Monday morning.",
+       "on",
+       "in",
+       "at",
+       "by",
+       "特定某天（含早晨）用 on。"
+      ],
+      [
+       "She is interested ___ learning Vietnamese.",
+       "in",
+       "on",
+       "at",
+       "for",
+       "be interested in＝對…有興趣。"
+      ],
+      [
+       "___ sun rises in the east.",
+       "The",
+       "A",
+       "An",
+       "Some",
+       "世上唯一的事物用 the。"
+      ],
+      [
+       "He apologized ___ being late.",
+       "for",
+       "of",
+       "at",
+       "with",
+       "apologize for＋原因。"
+      ],
+      [
+       "She is afraid ___ dogs.",
+       "of",
+       "from",
+       "to",
+       "at",
+       "be afraid of＝害怕。"
+      ],
+      [
+       "We walked ___ the bridge to get to the other side.",
+       "across",
+       "between",
+       "among",
+       "beside",
+       "across＝穿越、橫過。"
+      ]
+     ]
+    },
+    {
+     "t": "文法：條件句與關係詞",
+     "lv": null,
+     "cap": "選出正確答案",
+     "q": [
+      [
+       "If I ___ you, I would study harder.",
+       "were",
+       "am",
+       "will be",
+       "had been",
+       "與現在事實相反：If＋were，主句 would＋原形。"
+      ],
+      [
+       "If she had left earlier, she ___ the train.",
+       "would have caught",
+       "would catch",
+       "will catch",
+       "caught",
+       "與過去事實相反：had＋p.p.，主句 would have＋p.p.。"
+      ],
+      [
+       "The man ___ lives next door is a doctor.",
+       "who",
+       "which",
+       "whose",
+       "whom",
+       "先行詞是人且作主詞，用 who。"
+      ],
+      [
+       "This is the book ___ I told you about.",
+       "which",
+       "who",
+       "whose",
+       "where",
+       "先行詞是物，關係詞在子句中作 about 的受詞，用 which。"
+      ],
+      [
+       "The city ___ I was born is small.",
+       "where",
+       "who",
+       "whose",
+       "what",
+       "先行詞是地點，用 where。"
+      ],
+      [
+       "She is the girl ___ bag was stolen.",
+       "whose",
+       "who",
+       "which",
+       "whom",
+       "表所屬關係（她的包包）用 whose。"
+      ],
+      [
+       "Unless you hurry, you ___ miss the bus.",
+       "will",
+       "won't",
+       "would have",
+       "didn't",
+       "Unless＝If not，主句用 will。"
+      ],
+      [
+       "I wish I ___ more free time.",
+       "had",
+       "have",
+       "will have",
+       "having",
+       "wish＋過去式，表示與現在事實相反的願望。"
+      ],
+      [
+       "If it ___ tomorrow, the game will be canceled.",
+       "rains",
+       "will rain",
+       "rained",
+       "would rain",
+       "時間／條件副詞子句用現在式代替未來式。"
+      ],
+      [
+       "He asked me ___ I could help him.",
+       "if",
+       "that",
+       "what",
+       "which",
+       "間接問句的是非問，用 if 或 whether。"
+      ]
+     ]
+    },
+    {
+     "t": "多益 Part5 風格 2：詞性",
+     "lv": null,
+     "cap": "選出最適合填入的字",
+     "q": [
+      [
+       "Please review the ___ report before the meeting.",
+       "attached",
+       "attach",
+       "attachment",
+       "attachments",
+       "形容詞位置：attached（被附上的）修飾 report。"
+      ],
+      [
+       "The company is known for its ___ customer service.",
+       "excellent",
+       "excellence",
+       "excellently",
+       "excel",
+       "名詞 service 前用形容詞。"
+      ],
+      [
+       "She speaks English very ___.",
+       "fluently",
+       "fluent",
+       "fluency",
+       "more fluent",
+       "修飾動詞 speaks 用副詞。"
+      ],
+      [
+       "We need to ___ the schedule due to the weather.",
+       "adjust",
+       "adjustment",
+       "adjustable",
+       "adjustably",
+       "need to＋原形動詞。"
+      ],
+      [
+       "The ___ of the new software will begin next week.",
+       "installation",
+       "install",
+       "installed",
+       "installs",
+       "the ___ of 之間填名詞。"
+      ],
+      [
+       "Mr. Park is ___ for managing the sales team.",
+       "responsible",
+       "responsibility",
+       "respond",
+       "responsibly",
+       "be responsible for＝負責。"
+      ],
+      [
+       "Our office is ___ located near the station.",
+       "conveniently",
+       "convenient",
+       "convenience",
+       "conveniences",
+       "副詞修飾過去分詞 located。"
+      ],
+      [
+       "The new model is ___ expensive than the old one.",
+       "more",
+       "most",
+       "very",
+       "so",
+       "than 前用比較級 more expensive。"
+      ],
+      [
+       "Employees are required to ___ the safety rules.",
+       "follow",
+       "following",
+       "followed to",
+       "follows",
+       "be required to＋原形。"
+      ],
+      [
+       "The results were ___ better than we expected.",
+       "much",
+       "very",
+       "more",
+       "most",
+       "much 可修飾比較級；very 不可。"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

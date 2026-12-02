@@ -1,0 +1,47 @@
+{
+ "id": "en-vocab-1",
+ "ops": [
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "多益單字：辦公室",
+   "lv": null,
+   "words": "deadline|截止日期;schedule|行程表、安排;agenda|議程;invoice|發票、請款單;colleague|同事;supervisor|主管;resume|履歷;promotion|升遷;salary|薪水;overtime|加班;attend|出席;submit|提交"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "多益單字：會議與合約",
+   "lv": null,
+   "words": "negotiate|談判;proposal|提案;budget|預算;contract|合約;agreement|協議;confirm|確認;postpone|延期;cancel|取消;reschedule|改期;approve|核准;revise|修訂;deliver|交付"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "旅遊單字：機場與行程",
+   "lv": null,
+   "words": "boarding pass|登機證;luggage|行李;customs|海關;passport|護照;departure|出發;arrival|抵達;delay|延誤;gate|登機門;layover|轉機停留;reservation|預訂;itinerary|行程;souvenir|紀念品"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "生活單字：餐廳與購物",
+   "lv": null,
+   "words": "receipt|收據;refund|退款;discount|折扣;exchange|換貨;appetizer|開胃菜;beverage|飲料;tip|小費;take-out|外帶;fitting room|試衣間;cashier|收銀員;warranty|保固;order|點餐、訂單"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "英檢中級：形容詞",
+   "lv": null,
+   "words": "reliable|可靠的;flexible|有彈性的;convenient|方便的;available|可取得的、有空的;familiar|熟悉的;responsible|負責的;efficient|有效率的;generous|慷慨的;curious|好奇的;anxious|焦慮的;ordinary|普通的;obvious|明顯的"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "英檢中級：動詞",
+   "lv": null,
+   "words": "improve|改善;achieve|達成;prevent|預防;require|需要;encourage|鼓勵;recommend|推薦;suggest|建議;avoid|避免;compare|比較;predict|預測;persuade|說服;depend|依賴"
+  }
+ ]
+}

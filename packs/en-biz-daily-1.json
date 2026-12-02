@@ -1,0 +1,185 @@
+{
+ "id": "en-biz-daily-1",
+ "ops": [
+  {
+   "op": "units",
+   "lang": "en",
+   "units": [
+    {
+     "t": "商務英文情境 1",
+     "lv": null,
+     "cap": "選出最自然、正確的說法",
+     "q": [
+      [
+       "email 結尾，期待對方回覆",
+       "I look forward to hearing from you.",
+       "I look forward to hear from you.",
+       "I am looking forward hear you.",
+       "I wait forward to your reply.",
+       "look forward to 的 to 是介系詞，後接 V-ing。"
+      ],
+      [
+       "請對方確認收到",
+       "Please confirm receipt of this email.",
+       "Please confirm to receive this email.",
+       "Please confirming this email.",
+       "Please receipt confirm me.",
+       "confirm receipt of＝確認收到。"
+      ],
+      [
+       "為造成不便道歉",
+       "I apologize for the inconvenience.",
+       "I apologize the inconvenience for.",
+       "Sorry for inconvenient.",
+       "I apologize about inconvenient.",
+       "apologize for＋名詞。"
+      ],
+      [
+       "信中告知附件",
+       "Please find the attached file.",
+       "Please attach find the file.",
+       "I attach find you the file.",
+       "Please finding attached file.",
+       "Please find attached… 是商務信件慣用語。"
+      ],
+      [
+       "面試時說明經驗",
+       "I have three years of experience in marketing.",
+       "I have three year experience at marketing.",
+       "I am three years experience marketing.",
+       "My experience is marketing three years.",
+       "three years of experience in＋領域。"
+      ],
+      [
+       "面試回答優點",
+       "I'm good at solving problems under pressure.",
+       "I good at solve problems.",
+       "I am solving problem very good.",
+       "Problem solving is I.",
+       "be good at＋V-ing。"
+      ],
+      [
+       "詢問能否改期",
+       "Would it be possible to reschedule the meeting?",
+       "Is possible reschedule meeting?",
+       "Can we reschedule meeting be?",
+       "Would it possible to reschedule meeting?",
+       "Would it be possible to… 是禮貌的請求句型。"
+      ],
+      [
+       "表示完全同意",
+       "I completely agree with you.",
+       "I am agree with you.",
+       "I agreeing you complete.",
+       "I completely agree to you opinion.",
+       "agree 是動詞，不加 be；agree with＋人。"
+      ],
+      [
+       "電話中請對方稍候",
+       "Please hold while I transfer your call.",
+       "Please holding I transfer call you.",
+       "Hold please I transferring.",
+       "Please hold while I transferring your call.",
+       "while I transfer…：while 子句主詞後用一般動詞。"
+      ],
+      [
+       "提出建議",
+       "I suggest that we start the project next week.",
+       "I suggest to start the project next week.",
+       "I suggest we to start the project.",
+       "I suggest starting we the project.",
+       "suggest 後接 that 子句或 V-ing，不接 to V。"
+      ]
+     ]
+    },
+    {
+     "t": "日常會話情境 1",
+     "lv": null,
+     "cap": "選出最自然、正確的說法",
+     "q": [
+      [
+       "點咖啡",
+       "I'd like a cup of coffee, please.",
+       "I want coffee give me.",
+       "I am like coffee please.",
+       "Coffee I'd like a cup.",
+       "I'd like＝I would like，禮貌點餐用語。"
+      ],
+      [
+       "詢問商店幾點開門",
+       "What time does the store open?",
+       "What time the store opens?",
+       "How time does the store open?",
+       "When is open the store time?",
+       "疑問詞後用助動詞 does＋主詞＋原形動詞。"
+      ],
+      [
+       "詢問有沒有大一點的尺寸",
+       "Do you have this in a larger size?",
+       "Do you have this in more large?",
+       "Have you large size this?",
+       "Do you has this larger?",
+       "large 的比較級是 larger，不用 more large。"
+      ],
+      [
+       "問路去博物館",
+       "How can I get to the museum?",
+       "How can I go to museum is?",
+       "Where I can get museum?",
+       "How I can get to the museum?",
+       "疑問句要倒裝：How can I…?"
+      ],
+      [
+       "邀約吃晚餐",
+       "Would you like to have dinner with me?",
+       "Do you like to dinner with me?",
+       "You want have dinner me?",
+       "Will you like dinner with me?",
+       "Would you like to… 是邀請的禮貌句型。"
+      ],
+      [
+       "婉拒邀約",
+       "I'd love to, but I already have plans.",
+       "I love but I have plan already.",
+       "I'd love to, but I am having plan.",
+       "I love to but I already had planning.",
+       "I'd love to, but… 是客氣的婉拒句。"
+      ],
+      [
+       "租屋時問租金",
+       "How much is the rent per month?",
+       "How many is the rent each month?",
+       "What is much the rent?",
+       "How much the rent is per month?",
+       "問價錢用 How much，且疑問句要倒裝。"
+      ],
+      [
+       "打電話找人",
+       "May I speak to Ms. Wang, please?",
+       "May I speaking to Ms. Wang?",
+       "I can speak Ms. Wang please?",
+       "May speak I to Ms. Wang?",
+       "May I speak to…? 是標準電話用語。"
+      ],
+      [
+       "向醫生描述症狀",
+       "I have a sore throat and a fever.",
+       "I am have sore throat and fever.",
+       "My throat is sore and I fevering.",
+       "I have a pain throat and have fever.",
+       "sore throat＝喉嚨痛；have a fever＝發燒。"
+      ],
+      [
+       "請對方再說一次",
+       "Sorry, could you say that again?",
+       "Sorry, could you say again that?",
+       "Sorry, you can saying again?",
+       "Sorry, repeat that you could?",
+       "say that again＝再說一次，受詞 that 在副詞 again 前。"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
