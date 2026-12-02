@@ -1,0 +1,114 @@
+{
+ "id": "vi-sent-1",
+ "ops": [
+  {
+   "op": "units",
+   "lang": "vi",
+   "units": [
+    {
+     "t": "越南語常用句 1",
+     "lv": null,
+     "cap": "選出正確的越南語",
+     "q": [
+      [
+       "「我是台灣人」",
+       "Tôi là người Đài Loan",
+       "Tôi là người Việt Nam",
+       "Tôi là người Nhật Bản",
+       "Tôi là người Hàn Quốc",
+       "Tôi＝我，là＝是，người＝人，Đài Loan＝台灣。"
+      ],
+      [
+       "「謝謝」",
+       "Cảm ơn",
+       "Xin lỗi",
+       "Xin chào",
+       "Tạm biệt",
+       "Cảm ơn＝謝謝；Xin lỗi＝對不起；Xin chào＝你好；Tạm biệt＝再見。"
+      ],
+      [
+       "「對不起」",
+       "Xin lỗi",
+       "Cảm ơn",
+       "Không có gì",
+       "Tạm biệt",
+       "Xin lỗi 用於道歉或「不好意思，借過」。"
+      ],
+      [
+       "「你好嗎？」",
+       "Bạn khỏe không?",
+       "Bạn tên là gì?",
+       "Bạn bao nhiêu tuổi?",
+       "Bạn ở đâu?",
+       "khỏe＝健康，句尾 không 表示是非疑問。"
+      ],
+      [
+       "「這個多少錢？」",
+       "Cái này bao nhiêu tiền?",
+       "Cái này là gì?",
+       "Cái này ở đâu?",
+       "Cái này ngon không?",
+       "cái này＝這個，bao nhiêu tiền＝多少錢。"
+      ],
+      [
+       "「我不懂」",
+       "Tôi không hiểu",
+       "Tôi không thích",
+       "Tôi không có",
+       "Tôi không đi",
+       "không＋動詞＝不…；hiểu＝了解、懂。"
+      ],
+      [
+       "「廁所在哪裡？」",
+       "Nhà vệ sinh ở đâu?",
+       "Khách sạn ở đâu?",
+       "Sân bay ở đâu?",
+       "Chợ ở đâu?",
+       "nhà vệ sinh＝廁所；ở đâu＝在哪裡。"
+      ],
+      [
+       "「我想喝咖啡」",
+       "Tôi muốn uống cà phê",
+       "Tôi muốn ăn cơm",
+       "Tôi muốn mua vé",
+       "Tôi muốn đi ngủ",
+       "muốn＝想要，uống＝喝，cà phê＝咖啡。"
+      ],
+      [
+       "「太貴了」",
+       "Đắt quá",
+       "Rẻ quá",
+       "Ngon quá",
+       "Đẹp quá",
+       "形容詞＋quá＝太…了。đắt＝貴。"
+      ],
+      [
+       "「不要辣」",
+       "Không cay",
+       "Không ngọt",
+       "Không mặn",
+       "Không đói",
+       "cay＝辣，點餐時常說 không cay。"
+      ],
+      [
+       "「早安」",
+       "Chào buổi sáng",
+       "Chúc ngủ ngon",
+       "Chào buổi tối",
+       "Chào buổi chiều",
+       "buổi sáng＝早上；Chúc ngủ ngon＝晚安。"
+      ],
+      [
+       "「請再說一次」",
+       "Bạn nói lại được không?",
+       "Bạn ăn chưa?",
+       "Bạn ở đâu?",
+       "Bạn là ai?",
+       "nói lại＝再說；được không＝可以嗎。"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

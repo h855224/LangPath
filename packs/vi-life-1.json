@@ -1,0 +1,33 @@
+{
+ "id": "vi-life-1",
+ "ops": [
+  {
+   "op": "vocab",
+   "lang": "vi",
+   "t": "家人稱呼",
+   "lv": null,
+   "words": "ba|爸爸;mẹ|媽媽;anh trai|哥哥;chị gái|姐姐;em|弟弟、妹妹;ông|爺爺;bà|奶奶;con trai|兒子;con gái|女兒;chồng|丈夫;vợ|妻子;bạn bè|朋友"
+  },
+  {
+   "op": "vocab",
+   "lang": "vi",
+   "t": "顏色與形容",
+   "lv": null,
+   "words": "màu đỏ|紅色;màu xanh dương|藍色;màu xanh lá|綠色;màu vàng|黃色;màu trắng|白色;màu đen|黑色;màu hồng|粉紅色;màu cam|橘色;màu tím|紫色;màu nâu|咖啡色;màu xám|灰色;đẹp|漂亮"
+  },
+  {
+   "op": "vocab",
+   "lang": "vi",
+   "t": "時間與日期",
+   "lv": null,
+   "words": "hôm nay|今天;ngày mai|明天;hôm qua|昨天;bây giờ|現在;buổi sáng|早上;buổi trưa|中午;buổi chiều|下午;buổi tối|晚上;tuần|星期;tháng|月;năm|年;giờ|點鐘、小時"
+  },
+  {
+   "op": "vocab",
+   "lang": "vi",
+   "t": "常用動詞",
+   "lv": null,
+   "words": "ăn|吃;uống|喝;đi|去;đến|來、到;học|學習;làm việc|工作;ngủ|睡覺;nói|說;nghe|聽;nhìn|看;yêu|愛;thích|喜歡"
+  }
+ ]
+}

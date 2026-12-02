@@ -1,0 +1,20 @@
+{
+ "id": "tw-daily-2",
+ "ops": [
+  {
+   "op": "tw",
+   "t": "補回：同音異調詞",
+   "words": "bé|買|買;bē|賣|賣;sîn|神|神;sin|新|新;âng|紅|紅色;ang|翁|丈夫、老先生;thn̂g|糖|糖;thng|湯|湯;kiann|驚|害怕;kiánn|囝|孩子"
+  },
+  {
+   "op": "tw",
+   "t": "時間與日常 2",
+   "words": "tsit-má|這馬|現在;tsa-khí|早起|早上;àm-sî|暗時|晚上;kin-á-ji̍t|今仔日|今天;bîn-á-tsài|明仔載|明天;tsa-hng|昨昏|昨天;ka-tī|家己|自己;tshù|厝|房子;tshia|車|車子;bak-tsiu|目睭|眼睛;hó-tshiah|好食|好吃;hó-khuànn|好看|好看"
+  },
+  {
+   "op": "tw",
+   "t": "形容與動作 2",
+   "words": "kuì|貴|貴;suí|媠|漂亮;kuânn|懸|高;tuā|大|大;sè|細|小;lāu|老|老;khuànn|看|看;thiann|聽|聽;kóng|講|說;Tsiah-pá--buē|食飽未|吃飽了嗎;Tsài-kiànn|再見|再見;To-siā|多謝|謝謝"
+  }
+ ]
+}

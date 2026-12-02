@@ -1,0 +1,33 @@
+{
+ "id": "vi-travel-1",
+ "ops": [
+  {
+   "op": "vocab",
+   "lang": "vi",
+   "t": "旅遊交通",
+   "lv": null,
+   "words": "sân bay|機場;khách sạn|飯店;vé|票;hộ chiếu|護照;hành lý|行李;xe buýt|公車;xe máy|機車;taxi|計程車;bản đồ|地圖;đường|路;bên trái|左邊;bên phải|右邊"
+  },
+  {
+   "op": "vocab",
+   "lang": "vi",
+   "t": "購物殺價",
+   "lv": null,
+   "words": "bao nhiêu tiền|多少錢;đắt|貴;rẻ|便宜;mua|買;bán|賣;tiền|錢;giảm giá|打折;chợ|市場;cửa hàng|商店;túi|袋子;trả tiền|付錢;lấy cái này|我要這個"
+  },
+  {
+   "op": "vocab",
+   "lang": "vi",
+   "t": "餐廳點餐",
+   "lv": null,
+   "words": "món ăn|菜餚;thực đơn|菜單;nước|水;cà phê|咖啡;bia|啤酒;cay|辣;ngọt|甜;mặn|鹹;ngon|好吃;đói|餓;khát|渴;tính tiền|結帳"
+  },
+  {
+   "op": "vocab",
+   "lang": "vi",
+   "t": "身體與看病",
+   "lv": null,
+   "words": "đầu|頭;mắt|眼睛;mũi|鼻子;miệng|嘴巴;tay|手;chân|腳;bụng|肚子;đau|痛;bệnh viện|醫院;bác sĩ|醫生;thuốc|藥;sốt|發燒"
+  }
+ ]
+}

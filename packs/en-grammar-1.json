@@ -1,0 +1,272 @@
+{
+ "id": "en-grammar-1",
+ "ops": [
+  {
+   "op": "units",
+   "lang": "en",
+   "units": [
+    {
+     "t": "文法：時態與助動詞 1",
+     "lv": null,
+     "cap": "選出正確答案",
+     "q": [
+      [
+       "She ___ to work by bus every day.",
+       "goes",
+       "go",
+       "going",
+       "gone",
+       "第三人稱單數現在式動詞加 s／es。"
+      ],
+      [
+       "I ___ my homework when he called.",
+       "was doing",
+       "do",
+       "have done",
+       "am doing",
+       "過去進行式：過去某時正在進行。"
+      ],
+      [
+       "We ___ Japan twice.",
+       "have visited",
+       "visit",
+       "are visiting",
+       "will visited",
+       "現在完成式表經驗：have＋過去分詞。"
+      ],
+      [
+       "If it rains tomorrow, we ___ at home.",
+       "will stay",
+       "stayed",
+       "would stayed",
+       "stay to",
+       "真實條件句：If＋現在式，主句用 will。"
+      ],
+      [
+       "He is ___ than his brother.",
+       "taller",
+       "tall",
+       "tallest",
+       "more tall",
+       "two 者比較用比較級，短形容詞加 er。"
+      ],
+      [
+       "You ___ smoke here. It is forbidden.",
+       "must not",
+       "don't have to",
+       "need not to",
+       "may to",
+       "must not＝禁止；don't have to＝不必。"
+      ],
+      [
+       "The report ___ by the manager yesterday.",
+       "was written",
+       "wrote",
+       "is writing",
+       "has write",
+       "被動語態：be＋過去分詞，yesterday 用過去式。"
+      ],
+      [
+       "I look forward to ___ you.",
+       "seeing",
+       "see",
+       "saw",
+       "to see",
+       "look forward to 的 to 是介系詞，後接動名詞。"
+      ],
+      [
+       "There ___ many people in the park.",
+       "are",
+       "is",
+       "be",
+       "was being",
+       "many people 為複數，用 are。"
+      ],
+      [
+       "She asked me where I ___.",
+       "lived",
+       "live",
+       "am living",
+       "will live",
+       "間接問句時態一致：asked 為過去式，故用 lived。"
+      ]
+     ]
+    },
+    {
+     "t": "多益 Part5 風格 1",
+     "lv": null,
+     "cap": "選出最適合填入的字",
+     "q": [
+      [
+       "Please submit the form ___ Friday.",
+       "by",
+       "at",
+       "on to",
+       "since",
+       "by＋時間點＝在…之前（截止）。"
+      ],
+      [
+       "The meeting has been ___ until next week.",
+       "postponed",
+       "postpone",
+       "postponing",
+       "postpones",
+       "has been＋過去分詞（被動完成）。"
+      ],
+      [
+       "Ms. Lin is responsible ___ the budget.",
+       "for",
+       "to",
+       "at",
+       "with",
+       "be responsible for＝負責…。"
+      ],
+      [
+       "The new policy will take ___ next month.",
+       "effect",
+       "affect",
+       "effort",
+       "effective of",
+       "take effect＝生效；affect 是動詞「影響」。"
+      ],
+      [
+       "All employees must ___ their ID cards.",
+       "wear",
+       "wearing",
+       "worn",
+       "to wearing",
+       "must 後接原形動詞。"
+      ],
+      [
+       "The company is ___ a new branch in Tokyo.",
+       "opening",
+       "opened up to",
+       "open",
+       "opens of",
+       "is＋現在分詞表進行中的計畫。"
+      ],
+      [
+       "Please ___ me know if you have any questions.",
+       "let",
+       "make",
+       "tell to",
+       "say",
+       "let me know＝讓我知道。"
+      ],
+      [
+       "___ the heavy rain, the event was held as planned.",
+       "Despite",
+       "Because",
+       "Although",
+       "However",
+       "Despite＋名詞片語＝儘管；Although 後接子句。"
+      ],
+      [
+       "The manager, ___ is from Canada, speaks French.",
+       "who",
+       "which",
+       "whose",
+       "whom is",
+       "who 引導非限定關係子句，指人作主詞。"
+      ],
+      [
+       "Sales ___ by 10% last quarter.",
+       "increased",
+       "increase",
+       "has increasing",
+       "are increased",
+       "last quarter 為過去時間，increase 作不及物動詞用過去式。"
+      ]
+     ]
+    },
+    {
+     "t": "旅遊情境句 1",
+     "lv": null,
+     "cap": "選出最自然的說法",
+     "q": [
+      [
+       "在機場櫃檯想劃靠窗座位",
+       "Could I have a window seat, please?",
+       "I want window seat now.",
+       "Give me the window.",
+       "Window seat is mine.",
+       "Could I have…, please? 是禮貌的請求句型。"
+      ],
+      [
+       "問路：車站在哪裡？",
+       "Excuse me, where is the station?",
+       "Where station you?",
+       "Station is where I go?",
+       "You know station is?",
+       "Excuse me 開場，再用完整疑問句。"
+      ],
+      [
+       "飯店辦理入住",
+       "I have a reservation under Chen.",
+       "I am reserve Chen.",
+       "My room is booking.",
+       "Chen reserve have I.",
+       "have a reservation under＋姓名＝以某人名字訂房。"
+      ],
+      [
+       "在餐廳請服務生結帳",
+       "Could we have the check, please?",
+       "We pay you now.",
+       "Money is ready.",
+       "Bill make please.",
+       "美式 check／英式 bill，皆可用 Could we have… 請求。"
+      ],
+      [
+       "聽不懂，請對方慢一點",
+       "Could you speak more slowly, please?",
+       "Speak slow you.",
+       "Slow slow please.",
+       "I no hear you.",
+       "more slowly＝說慢一點；副詞用 slowly。"
+      ],
+      [
+       "詢問價錢",
+       "How much is this?",
+       "How many is this?",
+       "What price this is?",
+       "This is how cost?",
+       "How much 問價錢或不可數量。"
+      ],
+      [
+       "海關問來意",
+       "I'm here for sightseeing.",
+       "I am sightsee here.",
+       "I come for see.",
+       "Sightseeing my purpose is.",
+       "be here for＋名詞，說明來訪目的。"
+      ],
+      [
+       "向人道謝並說不客氣",
+       "You're welcome.",
+       "No thanks you.",
+       "It's nothing for me thank.",
+       "Welcome you.",
+       "Thank you 的標準回應：You're welcome。"
+      ],
+      [
+       "請對方幫忙拍照",
+       "Could you take a picture of us?",
+       "Can you photo us?",
+       "Take photo us please you.",
+       "Do picture we?",
+       "take a picture of＋人，請求用 Could you…?"
+      ],
+      [
+       "我迷路了",
+       "I'm lost. Could you help me?",
+       "I lose way.",
+       "I am losing myself way.",
+       "My way is no.",
+       "be lost＝迷路，再加上請求協助。"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
