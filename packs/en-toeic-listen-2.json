@@ -1,0 +1,275 @@
+{
+ "id": "en-toeic-listen-2",
+ "ops": [
+  {
+   "op": "units",
+   "lang": "en",
+   "units": [
+    {
+     "t": "多益聽力：Part 2 應答 2",
+     "lv": null,
+     "cap": "聽問句，選出最適當的回應",
+     "q": [
+      [
+       "How long will the repair take?",
+       "About two hours.",
+       "At the service desk.",
+       "Yes, it's broken.",
+       "Last Monday.",
+       "原句：How long will the repair take?　How long 問時間長度。"
+      ],
+      [
+       "Which room is the interview in?",
+       "The one next to the lobby.",
+       "At ten o'clock.",
+       "He's a good candidate.",
+       "Yes, I did.",
+       "原句：Which room is the interview in?　Which room 問哪一間，回答位置。"
+      ],
+      [
+       "Isn't the client coming at three?",
+       "No, they moved it to four.",
+       "On the third floor.",
+       "Because I was late.",
+       "She has three clients.",
+       "原句：Isn't the client coming at three?　否定疑問句，No 表示不是三點，並說明改時間。"
+      ],
+      [
+       "Would you prefer a window seat or an aisle seat?",
+       "Aisle, please.",
+       "Yes, I would.",
+       "It's a long flight.",
+       "At gate ten.",
+       "原句：Would you prefer a window seat or an aisle seat?　選擇疑問句直接選其中一個。"
+      ],
+      [
+       "Who ordered these office supplies?",
+       "I think it was Daniel.",
+       "By express mail.",
+       "Two boxes of pens.",
+       "Not yet.",
+       "原句：Who ordered these office supplies?　Who 問人。"
+      ],
+      [
+       "Can I pay by credit card?",
+       "Yes, we accept all major cards.",
+       "It's twenty dollars.",
+       "I paid yesterday.",
+       "The card is blue.",
+       "原句：Can I pay by credit card?　Can I…? 詢問許可，回答可以。"
+      ],
+      [
+       "Where did you put the sales contract?",
+       "It's in the top drawer.",
+       "Next Wednesday.",
+       "Yes, I'm in sales.",
+       "About ten pages.",
+       "原句：Where did you put the sales contract?　Where 問地點。"
+      ],
+      [
+       "How often does the shuttle bus run?",
+       "Every fifteen minutes.",
+       "To the airport.",
+       "About five dollars.",
+       "It's very comfortable.",
+       "原句：How often does the shuttle bus run?　How often 問頻率。"
+      ],
+      [
+       "I'm sorry I'm late.",
+       "No problem. We just started.",
+       "It's at seven.",
+       "The meeting room.",
+       "She drives a taxi.",
+       "原句：I'm sorry I'm late.　道歉的陳述句，用 No problem 回應。"
+      ],
+      [
+       "What do you think of the new design?",
+       "It looks great to me.",
+       "At the design studio.",
+       "Yes, it is a new one.",
+       "By the end of May.",
+       "原句：What do you think of the new design?　What do you think of…? 徵求意見。"
+      ],
+      [
+       "Why don't you take the day off tomorrow?",
+       "That's a good idea. I need a rest.",
+       "It's off the main road.",
+       "The day was long.",
+       "He took the train.",
+       "原句：Why don't you take the day off tomorrow?　Why don't you…? 是建議，可回答同意。"
+      ],
+      [
+       "Do you want me to book the conference room or will you?",
+       "I'll take care of it.",
+       "It's room 402.",
+       "Yes, a conference.",
+       "The books are on the shelf.",
+       "原句：Do you want me to book the conference room or will you?　選擇疑問句，回答由誰負責。"
+      ]
+     ],
+     "ty": "listen"
+    },
+    {
+     "t": "多益聽力：Part 3 簡短對話 2",
+     "lv": null,
+     "cap": "聽內容，回答問題",
+     "q": [
+      [
+       "M: Hi, I'm calling about the apartment listed on Maple Street. Is it still available? / W: Yes, it is. Would you like to schedule a viewing? / M: Yes, how about Saturday morning?¶Why is the man calling?",
+       "To ask about an apartment",
+       "To pay a bill",
+       "To report a problem",
+       "To cancel a lease",
+       "原文：M: Hi, I'm calling about the apartment listed on Maple Street. Is it still available? / W: Yes, it is. Would you like to schedule a viewing? / M: Yes, how about Saturday morning?　問：Why is the man calling?　第一句說明為了 Maple Street 的公寓來電。"
+      ],
+      [
+       "W: The projector in conference room B won't turn on. / M: Let me take a look. Oh, it was just unplugged. / W: Thanks. The clients arrive in ten minutes.¶What did the man find?",
+       "The projector was unplugged.",
+       "The room was booked.",
+       "The clients were late.",
+       "The cable was missing.",
+       "原文：W: The projector in conference room B won't turn on. / M: Let me take a look. Oh, it was just unplugged. / W: Thanks. The clients arrive in ten minutes.　問：What did the man find?　男士說 it was just unplugged。"
+      ],
+      [
+       "M: I'm looking for a gift for my wife's birthday. / W: How about this scarf? It's on sale this week. / M: It's lovely. I'll take it.¶What does the woman recommend?",
+       "A scarf",
+       "A watch",
+       "A handbag",
+       "A perfume",
+       "原文：M: I'm looking for a gift for my wife's birthday. / W: How about this scarf? It's on sale this week. / M: It's lovely. I'll take it.　問：What does the woman recommend?　How about this scarf? 是推薦。"
+      ],
+      [
+       "W: Our department needs two more staff members for the new project. / M: I'll talk to the director about hiring. Can you prepare a list of the skills we need?¶What does the man ask the woman to do?",
+       "Prepare a list of skills",
+       "Interview applicants",
+       "Write a report",
+       "Email the director",
+       "原文：W: Our department needs two more staff members for the new project. / M: I'll talk to the director about hiring. Can you prepare a list of the skills we need?　問：What does the man ask the woman to do?　Can you prepare a list of the skills…? 是請求。"
+      ],
+      [
+       "M: The train to downtown has been delayed. / W: Then let's take a taxi. We can't be late for the presentation. / M: Good idea. I'll call one now.¶What will the man do next?",
+       "Call a taxi",
+       "Check the schedule",
+       "Reschedule a presentation",
+       "Wait for the train",
+       "原文：M: The train to downtown has been delayed. / W: Then let's take a taxi. We can't be late for the presentation. / M: Good idea. I'll call one now.　問：What will the man do next?　I'll call one now＝叫計程車。"
+      ],
+      [
+       "W: Thank you for your order. Your total comes to forty-five dollars. / M: Can I get that delivered? / W: Yes, delivery is free for orders over forty dollars.¶Why is the delivery free?",
+       "The order is over forty dollars.",
+       "The man is a member.",
+       "It is a holiday.",
+       "The shop is nearby.",
+       "原文：W: Thank you for your order. Your total comes to forty-five dollars. / M: Can I get that delivered? / W: Yes, delivery is free for orders over forty dollars.　問：Why is the delivery free?　free for orders over forty dollars，總額 45 元符合。"
+      ],
+      [
+       "M: Did you get the email about the new parking rules? / W: Not yet. What changed? / M: Employees now need a permit to park in the front lot.¶What is required for parking in the front lot?",
+       "A permit",
+       "A reservation",
+       "A fee",
+       "A key card",
+       "原文：M: Did you get the email about the new parking rules? / W: Not yet. What changed? / M: Employees now need a permit to park in the front lot.　問：What is required for parking in the front lot?　need a permit＝需要許可證。"
+      ],
+      [
+       "W: I'm having trouble logging in to my account. / M: Have you tried resetting your password? / W: I'll do that now.¶What does the man suggest?",
+       "Resetting a password",
+       "Creating a new account",
+       "Calling customer service",
+       "Restarting a computer",
+       "原文：W: I'm having trouble logging in to my account. / M: Have you tried resetting your password? / W: I'll do that now.　問：What does the man suggest?　Have you tried resetting your password? 是建議。"
+      ],
+      [
+       "M: Our sales increased by fifteen percent this quarter. / W: That's great news. What was the main reason? / M: The new advertising campaign really worked.¶What does the man say caused the increase?",
+       "An advertising campaign",
+       "A lower price",
+       "A new store",
+       "A product recall",
+       "原文：M: Our sales increased by fifteen percent this quarter. / W: That's great news. What was the main reason? / M: The new advertising campaign really worked.　問：What does the man say caused the increase?　The new advertising campaign really worked。"
+      ],
+      [
+       "W: Would you like to take a tour of the factory before the meeting? / M: I'd love to, but I have to take a call at ten. / W: We can start the tour at ten thirty, after your call.¶What will they probably do after the call?",
+       "Take a factory tour",
+       "Start a meeting",
+       "Visit a client",
+       "Have lunch",
+       "原文：W: Would you like to take a tour of the factory before the meeting? / M: I'd love to, but I have to take a call at ten. / W: We can start the tour at ten thirty, after your call.　問：What will they probably do after the call?　start the tour at ten thirty, after your call。"
+      ]
+     ],
+     "ty": "listenq"
+    },
+    {
+     "t": "多益聽力：Part 4 簡短獨白 2",
+     "lv": null,
+     "cap": "聽內容，回答問題",
+     "q": [
+      [
+       "This is the morning traffic report. A truck has broken down on Highway 5, and traffic is moving slowly. Drivers are advised to use Route 9 instead.¶What are drivers advised to do?",
+       "Use Route 9",
+       "Take the train",
+       "Stay on Highway 5",
+       "Park downtown",
+       "原文：This is the morning traffic report. A truck has broken down on Highway 5, and traffic is moving slowly. Drivers are advised to use Route 9 instead.　問：What are drivers advised to do?　use Route 9 instead＝改走 Route 9。"
+      ],
+      [
+       "Hello, this is Mark from Sunrise Printing. Your brochures are ready for pick-up. Our shop is open until six o'clock today.¶What is the message about?",
+       "Printed brochures are ready",
+       "An invoice is overdue",
+       "A delivery is delayed",
+       "A job opening",
+       "原文：Hello, this is Mark from Sunrise Printing. Your brochures are ready for pick-up. Our shop is open until six o'clock today.　問：What is the message about?　Your brochures are ready for pick-up。"
+      ],
+      [
+       "Welcome aboard Flight 320 to Sydney. Our flight time today is about nine hours. Please keep your seatbelt fastened while seated.¶How long is the flight?",
+       "About nine hours",
+       "About six hours",
+       "About three hours",
+       "About twelve hours",
+       "原文：Welcome aboard Flight 320 to Sydney. Our flight time today is about nine hours. Please keep your seatbelt fastened while seated.　問：How long is the flight?　flight time today is about nine hours。"
+      ],
+      [
+       "Attention shoppers. The store will close in fifteen minutes. Please bring your purchases to the checkout counters.¶What are customers asked to do?",
+       "Go to the checkout counters",
+       "Leave the store immediately",
+       "Return their carts",
+       "Visit the information desk",
+       "原文：Attention shoppers. The store will close in fifteen minutes. Please bring your purchases to the checkout counters.　問：What are customers asked to do?　bring your purchases to the checkout counters。"
+      ],
+      [
+       "Good afternoon, staff. The new coffee machine has been installed in the break room. Please read the instructions posted next to it before using it.¶Where is the new machine?",
+       "In the break room",
+       "In the lobby",
+       "In the cafeteria",
+       "In the parking garage",
+       "原文：Good afternoon, staff. The new coffee machine has been installed in the break room. Please read the instructions posted next to it before using it.　問：Where is the new machine?　installed in the break room。"
+      ],
+      [
+       "Thanks for joining today's workshop on time management. First, I'll explain three simple techniques. Then, you'll try them in small groups.¶What will participants do after the explanation?",
+       "Practice in small groups",
+       "Take a written test",
+       "Watch a video",
+       "Submit a report",
+       "原文：Thanks for joining today's workshop on time management. First, I'll explain three simple techniques. Then, you'll try them in small groups.　問：What will participants do after the explanation?　Then, you'll try them in small groups。"
+      ],
+      [
+       "Hi, this is Dr. Lee's office. Your appointment tomorrow has been moved from two o'clock to three thirty. Please call us if that doesn't work for you.¶What has changed?",
+       "The appointment time",
+       "The doctor",
+       "The office address",
+       "The fee",
+       "原文：Hi, this is Dr. Lee's office. Your appointment tomorrow has been moved from two o'clock to three thirty. Please call us if that doesn't work for you.　問：What has changed?　moved from two o'clock to three thirty＝時間改變。"
+      ],
+      [
+       "Our company picnic will be held on Sunday, May 18, at Riverside Park. Family members are welcome. Please sign up by Friday.¶What should employees do by Friday?",
+       "Sign up for the picnic",
+       "Pay a fee",
+       "Submit a report",
+       "Book a hotel",
+       "原文：Our company picnic will be held on Sunday, May 18, at Riverside Park. Family members are welcome. Please sign up by Friday.　問：What should employees do by Friday?　Please sign up by Friday。"
+      ]
+     ],
+     "ty": "listenq"
+    }
+   ]
+  }
+ ]
+}

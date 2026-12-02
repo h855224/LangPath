@@ -1,0 +1,47 @@
+{
+ "id": "en-vocab-2",
+ "ops": [
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "多益單字：行銷與銷售",
+   "lv": null,
+   "words": "advertisement|廣告;customer|顧客;competitor|競爭對手;market share|市占率;launch|推出;promote|推廣;brand|品牌;survey|問卷調查;target|目標;profit|利潤;revenue|營收;demand|需求"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "多益單字：人資與招聘",
+   "lv": null,
+   "words": "applicant|應徵者;candidate|候選人;interview|面試;qualification|資格;experience|經驗;hire|僱用;resign|辭職;retire|退休;benefit|福利;position|職位;training|訓練;performance|績效"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "多益單字：財務與銀行",
+   "lv": null,
+   "words": "account|帳戶;deposit|存款;withdraw|提領;balance|餘額;loan|貸款;interest|利息;tax|稅;expense|開銷;payment|付款;transfer|轉帳;fee|費用;insurance|保險"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "多益單字：科技與設備",
+   "lv": null,
+   "words": "software|軟體;install|安裝;update|更新;password|密碼;download|下載;upload|上傳;network|網路;device|裝置;battery|電池;screen|螢幕;file|檔案;backup|備份"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "生活單字：健康",
+   "lv": null,
+   "words": "appointment|預約;symptom|症狀;prescription|處方;allergy|過敏;exercise|運動;nutrition|營養;recover|康復;injury|受傷;pharmacy|藥局;vaccine|疫苗;stress|壓力;diet|飲食"
+  },
+  {
+   "op": "vocab",
+   "lang": "en",
+   "t": "英檢中級：名詞",
+   "lv": null,
+   "words": "opportunity|機會;environment|環境;advantage|優點;disadvantage|缺點;habit|習慣;culture|文化;tradition|傳統;society|社會;technology|科技;education|教育;influence|影響;attitude|態度"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "id": "en-read-1",
+ "ops": [
+  {
+   "op": "units",
+   "lang": "en",
+   "units": [
+    {
+     "t": "英檢閱讀 1：公告",
+     "lv": null,
+     "cap": "閱讀後選出正確答案",
+     "q": [
+      [
+       "Notice: The company cafeteria will be closed for renovation from March 3 to March 14. During this time, employees may buy lunch at the cafe across the street, which offers a 10 percent discount with a staff ID. The cafeteria will reopen on March 17 with a larger menu.　【問題】When will the cafeteria reopen?",
+       "March 17",
+       "March 14",
+       "March 3",
+       "March 10",
+       "文末：reopen on March 17。"
+      ],
+      [
+       "Notice: The company cafeteria will be closed for renovation from March 3 to March 14. During this time, employees may buy lunch at the cafe across the street, which offers a 10 percent discount with a staff ID. The cafeteria will reopen on March 17 with a larger menu.　【問題】What do employees need to get the discount?",
+       "A staff ID",
+       "A coupon",
+       "A receipt",
+       "A membership card",
+       "with a staff ID。"
+      ],
+      [
+       "Notice: The company cafeteria will be closed for renovation from March 3 to March 14. During this time, employees may buy lunch at the cafe across the street, which offers a 10 percent discount with a staff ID. The cafeteria will reopen on March 17 with a larger menu.　【問題】What will be new when the cafeteria reopens?",
+       "A larger menu",
+       "Lower prices",
+       "Longer hours",
+       "A new location",
+       "reopen… with a larger menu。"
+      ],
+      [
+       "Notice: The company cafeteria will be closed for renovation from March 3 to March 14. During this time, employees may buy lunch at the cafe across the street, which offers a 10 percent discount with a staff ID. The cafeteria will reopen on March 17 with a larger menu.　【問題】Why is the cafeteria closed?",
+       "For renovation",
+       "For a holiday",
+       "For an inspection",
+       "For a staff party",
+       "closed for renovation。"
+      ]
+     ]
+    },
+    {
+     "t": "英檢閱讀 2：電子郵件",
+     "lv": null,
+     "cap": "閱讀後選出正確答案",
+     "q": [
+      [
+       "Hi Karen, I'm writing to confirm our meeting on Thursday at 10 a.m. in Room 204. Please bring the latest sales figures and the new product samples. If you have any trouble finding the room, call me at extension 355. Best, Tom　【問題】What is the purpose of the email?",
+       "To confirm a meeting",
+       "To cancel a trip",
+       "To ask for a refund",
+       "To offer a job",
+       "I'm writing to confirm our meeting。"
+      ],
+      [
+       "Hi Karen, I'm writing to confirm our meeting on Thursday at 10 a.m. in Room 204. Please bring the latest sales figures and the new product samples. If you have any trouble finding the room, call me at extension 355. Best, Tom　【問題】What should Karen bring?",
+       "Sales figures and product samples",
+       "A budget plan and a contract",
+       "Her laptop and a photo",
+       "Lunch for the team",
+       "Please bring the latest sales figures and the new product samples。"
+      ],
+      [
+       "Hi Karen, I'm writing to confirm our meeting on Thursday at 10 a.m. in Room 204. Please bring the latest sales figures and the new product samples. If you have any trouble finding the room, call me at extension 355. Best, Tom　【問題】What should Karen do if she can't find the room?",
+       "Call Tom",
+       "Ask the receptionist",
+       "Wait in the lobby",
+       "Send an email",
+       "call me at extension 355，me 指 Tom。"
+      ],
+      [
+       "Hi Karen, I'm writing to confirm our meeting on Thursday at 10 a.m. in Room 204. Please bring the latest sales figures and the new product samples. If you have any trouble finding the room, call me at extension 355. Best, Tom　【問題】When is the meeting?",
+       "Thursday at 10 a.m.",
+       "Tuesday at 10 a.m.",
+       "Thursday at 2 p.m.",
+       "Friday at 10 a.m.",
+       "on Thursday at 10 a.m.。"
+      ]
+     ]
+    },
+    {
+     "t": "英檢閱讀 3：短文",
+     "lv": null,
+     "cap": "閱讀後選出正確答案",
+     "q": [
+      [
+       "Mia moved to a new city last year. At first, she felt lonely because she did not know anyone. Then she joined a local cooking class, where she met several friendly people. Now she cooks dinner for her new friends every Sunday.　【問題】Why did Mia feel lonely at first?",
+       "She did not know anyone.",
+       "She lost her job.",
+       "She disliked the city.",
+       "She was ill.",
+       "because she did not know anyone。"
+      ],
+      [
+       "Mia moved to a new city last year. At first, she felt lonely because she did not know anyone. Then she joined a local cooking class, where she met several friendly people. Now she cooks dinner for her new friends every Sunday.　【問題】How did Mia meet friends?",
+       "By joining a cooking class",
+       "By visiting neighbors",
+       "By working overtime",
+       "By taking a trip",
+       "she joined a local cooking class。"
+      ],
+      [
+       "Mia moved to a new city last year. At first, she felt lonely because she did not know anyone. Then she joined a local cooking class, where she met several friendly people. Now she cooks dinner for her new friends every Sunday.　【問題】What does Mia do every Sunday?",
+       "Cook dinner for friends",
+       "Attend a class",
+       "Call her family",
+       "Move house",
+       "she cooks dinner for her new friends every Sunday。"
+      ],
+      [
+       "Mia moved to a new city last year. At first, she felt lonely because she did not know anyone. Then she joined a local cooking class, where she met several friendly people. Now she cooks dinner for her new friends every Sunday.　【問題】What can be inferred about Mia now?",
+       "She is less lonely than before.",
+       "She plans to move again.",
+       "She dislikes cooking.",
+       "She is a professional chef.",
+       "她交到朋友並每週聚會，代表不再那麼孤單。"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
